@@ -1,166 +1,111 @@
-(function(){
-function injectExtraRoi() {
-  const viewRoi = document.getElementById('viewRoi');
-  if (!viewRoi) return;
-
-  const observer = new MutationObserver(() => {
-    const grid = viewRoi.querySelector('.calc-grid');
-    if (grid && !document.getElementById('roiCard5')) {
-      // 5. Шинопровод против пучков силового кабеля (экономия на СМР)
-      const c5 = document.createElement('div');
-      c5.id = 'roiCard5';
-      c5.className = 'calc-card';
-      c5.innerHTML = `
-<h3>5. Шинопровод vs Кабель (экономия на монтаже)</h3>
-<label>Длина трассы (м) и Стоимость шинопровода с коробками (руб.):</label>
-<div style="display:flex;gap:8px">
-<input type="number" id="roiBusLen" value="120" oninput="calcRoiBus()">
-<input type="number" id="roiBusCost" value="1450000" oninput="calcRoiBus()">
-</div>
-<label>Стоимость кабеля, лотков и муфт (руб.):</label>
-<input type="number" id="roiCabMat" value="1180000" oninput="calcRoiBus()">
-<label>Стоимость монтажа кабеля (руб.) и Монтажа шинопровода (руб.):</label>
-<div style="display:flex;gap:8px">
-<input type="number" id="roiCabMnt" value="480000" oninput="calcRoiBus()">
-<input type="number" id="roiBusMnt" value="140000" oninput="calcRoiBus()">
-</div>
-<div class="calc-res" id="resRoiBus"></div>
-<button class="btn-w" style="margin:8px 0 0 0;width:100%" onclick="dlTeo('bus')">📥 Выгрузить ТЭО в Word (.doc)</button>`;
-
-      // 6. Защита от простоя конвейера / ЧПУ / ЦОД (ДКИН / ИБП)
-      const c6 = document.createElement('div');
-      c6.className = 'calc-card';
-      c6.innerHTML = `
-<h3>6. Защита от простоя линии (ДКИН / пром-ИБП)</h3>
-<label>Убыток от 1 часа простоя линии / брака (руб./час):</label>
-<input type="number" id="roiStopHour" value="250000" oninput="calcRoiStop()">
-<label>Число посадок/отключений в год и Среднее время перезапуска (ч):</label>
-<div style="display:flex;gap:8px">
-<input type="number" id="roiStopCnt" value="4" oninput="calcRoiStop()">
-<input type="number" step="0.5" id="roiStopTime" value="1.5" oninput="calcRoiStop()">
-</div>
-<label>Бюджет внедрения ДКИН / пром-ИБП с монтажом (руб.):</label>
-<input type="number" id="roiStopCost" value="950000" oninput="calcRoiStop()">
-<div class="calc-res" id="resRoiStop"></div>
-<button class="btn-w" style="margin:8px 0 0 0;width:100%" onclick="dlTeo('stop')">📥 Выгрузить ТЭО в Word (.doc)</button>`;
-
-      // 7. Защита компрессоров и насосов (реле контроля фаз / УЗИП)
-      const c7 = document.createElement('div');
-      c7.className = 'calc-card';
-      c7.innerHTML = `
-<h3>7. Защита компрессоров/насосов от перекоса фаз</h3>
-<label>Стоимость ремонта/замены 1 компрессора или насоса (руб.):</label>
-<input type="number" id="roiCompPrice" value="180000" oninput="calcRoiComp()">
-<label>Ущерб от порчи продукции / простоя при аварии (руб.):</label>
-<input type="number" id="roiCompLoss" value="90000" oninput="calcRoiComp()">
-<label>Стоимость щитовой защиты (реле фаз + УЗИП) с монтажом (руб.):</label>
-<input type="number" id="roiCompDef" value="35000" oninput="calcRoiComp()">
-<div class="calc-res" id="resRoiComp"></div>
-<button class="btn-w" style="margin:8px 0 0 0;width:100%" onclick="dlTeo('comp')">📥 Выгрузить ТЭО в Word (.doc)</button>`;
-
-      // 8. Замена старых масляных ТП (снижение потерь холостого хода)
-      const c8 = document.createElement('div');
-      c8.className = 'calc-card';
-      c8.innerHTML = `
-<h3>8. Замена старого трансформатора (потери х.х. P₀)</h3>
-<label>Потери х.х. старого ТМ (кВт) и Нового ТМГ/ТСЛ (кВт):</label>
-<div style="display:flex;gap:8px">
-<input type="number" step="0.05" id="roiTpOld" value="1.80" oninput="calcRoiTpLoss()">
-<input type="number" step="0.05" id="roiTpNew" value="0.75" oninput="calcRoiTpLoss()">
-</div>
-<label>Тариф (руб./кВт·ч) и Разница в цене модернизации (руб.):</label>
-<div style="display:flex;gap:8px">
-<input type="number" step="0.1" id="roiTpTar" value="7.5" oninput="calcRoiTpLoss()">
-<input type="number" id="roiTpCost" value="320000" oninput="calcRoiTpLoss()">
-</div>
-<div class="calc-res" id="resRoiTpLoss"></div>
-<button class="btn-w" style="margin:8px 0 0 0;width:100%" onclick="dlTeo('tploss')">📥 Выгрузить ТЭО в Word (.doc)</button>`;
-
-      grid.append(c5, c6, c7, c8);
-      calcRoiBus(); calcRoiStop(); calcRoiComp(); calcRoiTpLoss();
-    }
-  });
-  observer.observe(viewRoi, { childList: true });
-}
-window.calcRoiBus = function() {
-  const len = parseFloat(document.getElementById('roiBusLen').value) || 0;
-  const bCost = parseFloat(document.getElementById('roiBusCost').value) || 0;
-  const cMat = parseFloat(document.getElementById('roiCabMat').value) || 0;
-  const cMnt = parseFloat(document.getElementById('roiCabMnt').value) || 0;
-  const bMnt = parseFloat(document.getElementById('roiBusMnt').value) || 0;
-
-  const totalCab = cMat + cMnt;
-  const totalBus = bCost + bMnt;
-  const save = totalCab - totalBus;
-
-  const txt = 'Итого кабельная трасса под ключ: ' + Math.round(totalCab).toLocaleString('ru-RU') + ' руб.\n' +
-    'Итого шинопровод под ключ: ' + Math.round(totalBus).toLocaleString('ru-RU') + ' руб.\n' +
-    (save >= 0
-      ? '✅ Прямая экономия на этапе СМР: ' + Math.round(save).toLocaleString('ru-RU') + ' руб. (плюс сокращение сроков монтажа в 3 раза).'
-      : 'Переплата за шинопровод: ' + Math.abs(Math.round(save)).toLocaleString('ru-RU') + ' руб. (окупается за счёт компактности и возможности переноса отводов).');
-
-  document.getElementById('resRoiBus').innerText = txt;
-  if (window.teoTexts) {
-    window.teoTexts.bus = 'ТЭО: СРАВНЕНИЕ МАГИСТРАЛЬНОГО ШИНОПРОВОДА И КАБЕЛЬНОЙ ЛИНИИ (' + len + ' м)\n' + txt;
+window.renderExtraRoiCards = function(grid) {
+  function makeCard(title, fieldsHtml, resId, teoKey) {
+    const c = document.createElement('div');
+    c.className = 'calc-card';
+    const h = document.createElement('h3');
+    h.textContent = title;
+    const body = document.createElement('div');
+    body.innerHTML = fieldsHtml;
+    const res = document.createElement('div');
+    res.className = 'calc-res';
+    res.id = resId;
+    const btn = document.createElement('button');
+    btn.className = 'btn-w';
+    btn.style.cssText = 'margin:8px 0 0 0;width:100%';
+    btn.textContent = '📥 Выгрузить ТЭО в Word (.doc)';
+    btn.onclick = function() { if (window.dlTeo) window.dlTeo(teoKey); };
+    c.append(h, body, res, btn);
+    return c;
   }
+
+  const f5 = '<label>Кол-во светильников (шт.) и Часов работы в сутки:</label>' +
+    '<div style="display:flex;gap:8px"><input type="number" id="rLedN" value="120" oninput="calcRoi5()"><input type="number" id="rLedH" value="12" oninput="calcRoi5()"></div>' +
+    '<label>Мощность старой лампы (Вт) и Нового LED (Вт):</label>' +
+    '<div style="display:flex;gap:8px"><input type="number" id="rLedOld" value="250" oninput="calcRoi5()"><input type="number" id="rLedNew" value="100" oninput="calcRoi5()"></div>' +
+    '<label>Тариф (руб./кВт·ч) и Бюджет с монтажом (руб.):</label>' +
+    '<div style="display:flex;gap:8px"><input type="number" step="0.1" id="rLedTar" value="7.5" oninput="calcRoi5()"><input type="number" id="rLedCost" value="720000" oninput="calcRoi5()"></div>';
+
+  const f6 = '<label>Потери х.х. P₀: старый / новый ТП (кВт):</label>' +
+    '<div style="display:flex;gap:8px"><input type="number" step="0.05" id="rTpP0Old" value="1.80" oninput="calcRoi6()"><input type="number" step="0.05" id="rTpP0New" value="0.75" oninput="calcRoi6()"></div>' +
+    '<label>Потери к.з. Pк: старый / новый (кВт) и Загрузка Кз:</label>' +
+    '<div style="display:flex;gap:6px"><input type="number" step="0.1" id="rTpPkOld" value="7.6" oninput="calcRoi6()"><input type="number" step="0.1" id="rTpPkNew" value="5.4" oninput="calcRoi6()"><input type="number" step="0.05" id="rTpLoad" value="0.65" oninput="calcRoi6()"></div>' +
+    '<label>Тариф (руб./кВт·ч) и Разница в цене ТП (руб.):</label>' +
+    '<div style="display:flex;gap:8px"><input type="number" step="0.1" id="rTpTar" value="7.5" oninput="calcRoi6()"><input type="number" id="rTpDiff" value="350000" oninput="calcRoi6()"></div>';
+
+  const f7 = '<label>Убыток от 1 часа простоя и брака сырья (руб./час):</label>' +
+    '<input type="number" id="rStHr" value="250000" oninput="calcRoi7()">' +
+    '<label>Число сбоев в год и Время перезапуска линии (ч):</label>' +
+    '<div style="display:flex;gap:8px"><input type="number" id="rStCnt" value="4" oninput="calcRoi7()"><input type="number" step="0.5" id="rStTm" value="1.5" oninput="calcRoi7()"></div>' +
+    '<label>Бюджет ДКИН / пром-ИБП под ключ (руб.):</label>' +
+    '<input type="number" id="rStCost" value="950000" oninput="calcRoi7()">';
+
+  const f8 = '<label>Стоимость замены 1 компрессора/насоса (руб.):</label>' +
+    '<input type="number" id="rCpP" value="180000" oninput="calcRoi8()">' +
+    '<label>Ущерб от порчи товара / простоя при аварии (руб.):</label>' +
+    '<input type="number" id="rCpL" value="90000" oninput="calcRoi8()">' +
+    '<label>Цена щитовой защиты (реле фаз + УЗИП) с СМР (руб.):</label>' +
+    '<input type="number" id="rCpD" value="35000" oninput="calcRoi8()">';
+
+  grid.append(
+    makeCard('5. Модернизация освещения на LED (учёт ПРА)', f5, 'resRoi5', 'led'),
+    makeCard('6. Замена старого ТМ на энергоэффективный ТМГ', f6, 'resRoi6', 'tploss'),
+    makeCard('7. Защита от простоя конвейера / ЧПУ / ЦОД', f7, 'resRoi7', 'stop'),
+    makeCard('8. Защита компрессоров/насосов от аварий сети', f8, 'resRoi8', 'comp')
+  );
+  calcRoi5(); calcRoi6(); calcRoi7(); calcRoi8();
 };
 
-window.calcRoiStop = function() {
-  const hrCost = parseFloat(document.getElementById('roiStopHour').value) || 0;
-  const cnt = parseFloat(document.getElementById('roiStopCnt').value) || 0;
-  const tm = parseFloat(document.getElementById('roiStopTime').value) || 0;
-  const inv = parseFloat(document.getElementById('roiStopCost').value) || 0;
-
-  const yearLoss = hrCost * cnt * tm;
-  const months = yearLoss > 0 ? (inv / (yearLoss / 12)) : 0;
-
-  const txt = 'Предотвращаемый ущерб от простоев: ' + Math.round(yearLoss).toLocaleString('ru-RU') + ' руб./год\n' +
-    'Расчётный срок окупаемости: ' + months.toFixed(1) + ' мес. (система окупается за ' + (inv / Math.max(1, hrCost * tm)).toFixed(1) + ' сбоя в сети).';
-
-  document.getElementById('resRoiStop').innerText = txt;
-  if (window.teoTexts) {
-    window.teoTexts.stop = 'ТЭО: ЗАЩИТА ПРОИЗВОДСТВА ОТ ПРОВАЛОВ НАПРЯЖЕНИЯ (ДКИН / ПРОМ-ИБП)\n' + txt + '\nФормула: Ущерб_год = N_сбоев × T_перезапуска × C_часа_простоя.';
-  }
+window.calcRoi5 = function() {
+  const cnt = parseFloat(document.getElementById('rLedN').value) || 0;
+  const hrs = parseFloat(document.getElementById('rLedH').value) || 0;
+  const pOld = parseFloat(document.getElementById('rLedOld').value) || 0;
+  const pNew = parseFloat(document.getElementById('rLedNew').value) || 0;
+  const tar = parseFloat(document.getElementById('rLedTar').value) || 0;
+  const cost = parseFloat(document.getElementById('rLedCost').value) || 0;
+  const saveKw = (((pOld * 1.15) - pNew) * cnt * hrs * 365) / 1000;
+  const saveRub = saveKw * tar;
+  const months = saveRub > 0 ? (cost / (saveRub / 12)) : 0;
+  const txt = 'Экономия (с учётом +15% потерь в дросселе ПРА): ' + Math.round(saveKw).toLocaleString('ru-RU') + ' кВт·ч/год\nЭкономия по счётчику: ' + Math.round(saveRub).toLocaleString('ru-RU') + ' руб./год\nСрок окупаемости: ' + months.toFixed(1) + ' мес.';
+  document.getElementById('resRoi5').innerText = txt;
+  if (window.teoTexts) window.teoTexts.led = 'ТЭО: ЗАМЕНА ОСВЕЩЕНИЯ НА LED (' + cnt + ' шт.)\n' + txt;
 };
 
-window.calcRoiComp = function() {
-  const cPrice = parseFloat(document.getElementById('roiCompPrice').value) || 0;
-  const cLoss = parseFloat(document.getElementById('roiCompLoss').value) || 0;
-  const defCost = parseFloat(document.getElementById('roiCompDef').value) || 0;
-
-  const oneCrash = cPrice + cLoss;
-  const ratio = defCost > 0 ? (oneCrash / defCost) : 0;
-
-  const txt = 'Убыток от 1 аварии (ремонт + порча товара): ' + Math.round(oneCrash).toLocaleString('ru-RU') + ' руб.\n' +
-    'Стоимость комплексной защиты: ' + Math.round(defCost).toLocaleString('ru-RU') + ' руб.\n' +
-    '✅ Защита дешевле одной аварии в ' + ratio.toFixed(1) + ' раз (окупается при первом же скачке/обрыве нуля).';
-
-  document.getElementById('resRoiComp').innerText = txt;
-  if (window.teoTexts) {
-    window.teoTexts.comp = 'ТЭО: ЗАЩИТА ХОЛОДИЛЬНОГО И НАСОСНОГО ОБОРУДОВАНИЯ ОТ ПЕРЕКОСА ФАЗ\n' + txt;
-  }
+window.calcRoi6 = function() {
+  const p0Old = parseFloat(document.getElementById('rTpP0Old').value) || 0;
+  const p0New = parseFloat(document.getElementById('rTpP0New').value) || 0;
+  const pkOld = parseFloat(document.getElementById('rTpPkOld').value) || 0;
+  const pkNew = parseFloat(document.getElementById('rTpPkNew').value) || 0;
+  const kz = parseFloat(document.getElementById('rTpLoad').value) || 0.65;
+  const tar = parseFloat(document.getElementById('rTpTar').value) || 0;
+  const diff = parseFloat(document.getElementById('rTpDiff').value) || 0;
+  const deltaP = Math.max(0, (p0Old - p0New) + (pkOld - pkNew) * kz * kz);
+  const saveKw = deltaP * 8760;
+  const saveRub = saveKw * tar;
+  const years = saveRub > 0 ? (diff / saveRub) : 0;
+  const txt = 'Снижение потерь (P₀ + Pк·Кз²): ' + deltaP.toFixed(2) + ' кВт (' + Math.round(saveKw).toLocaleString('ru-RU') + ' кВт·ч/год)\nЭкономия: ' + Math.round(saveRub).toLocaleString('ru-RU') + ' руб./год • Окупаемость: ' + years.toFixed(1) + ' года.';
+  document.getElementById('resRoi6').innerText = txt;
+  if (window.teoTexts) window.teoTexts.tploss = 'ТЭО: ЗАМЕНА ТРАНСФОРМАТОРА (СНИЖЕНИЕ ПОТЕРЬ P₀ И Pк)\n' + txt;
 };
 
-window.calcRoiTpLoss = function() {
-  const pOld = parseFloat(document.getElementById('roiTpOld').value) || 0;
-  const pNew = parseFloat(document.getElementById('roiTpNew').value) || 0;
-  const tar = parseFloat(document.getElementById('roiTpTar').value) || 0;
-  const cost = parseFloat(document.getElementById('roiTpCost').value) || 0;
-
-  // 8760 часов работы трансформатора в год в режиме холостого хода
-  const saveKwYear = Math.max(0, (pOld - pNew) * 8760);
-  const saveRubYear = saveKwYear * tar;
-  const years = saveRubYear > 0 ? (cost / saveRubYear) : 0;
-
-  const txt = 'Снижение потерь х.х.: ' + Math.round(saveKwYear).toLocaleString('ru-RU') + ' кВт·ч/год\n' +
-    'Пассивная экономия по счётчику: ' + Math.round(saveRubYear).toLocaleString('ru-RU') + ' руб./год\n' +
-    'Срок окупаемости разницы в цене: ' + years.toFixed(1) + ' года (при сроке службы ТП 25–30 лет).';
-
-  document.getElementById('resRoiTpLoss').innerText = txt;
-  if (window.teoTexts) {
-    window.teoTexts.tploss = 'ТЭО: СНИЖЕНИЕ ПОТЕРЬ ХОЛОСТОГО ХОДА ПРИ ЗАМЕНЕ СИЛОВОГО ТРАНСФОРМАТОРА\n' + txt + '\nФормула: ΔW = (P₀_стар − P₀_нов) × 8760 ч.';
-  }
+window.calcRoi7 = function() {
+  const hr = parseFloat(document.getElementById('rStHr').value) || 0;
+  const cnt = parseFloat(document.getElementById('rStCnt').value) || 0;
+  const tm = parseFloat(document.getElementById('rStTm').value) || 0;
+  const cost = parseFloat(document.getElementById('rStCost').value) || 0;
+  const lossYear = hr * cnt * tm;
+  const months = lossYear > 0 ? (cost / (lossYear / 12)) : 0;
+  const txt = 'Предотвращаемый ущерб: ' + Math.round(lossYear).toLocaleString('ru-RU') + ' руб./год\nОкупаемость: ' + months.toFixed(1) + ' мес. (за ' + (cost / Math.max(1, hr * tm)).toFixed(1) + ' сбоя).';
+  document.getElementById('resRoi7').innerText = txt;
+  if (window.teoTexts) window.teoTexts.stop = 'ТЭО: ЗАЩИТА ОТ ПРОВАЛОВ НАПРЯЖЕНИЯ\n' + txt;
 };
 
-setTimeout(injectExtraRoi, 550);
-})();
+window.calcRoi8 = function() {
+  const p = parseFloat(document.getElementById('rCpP').value) || 0;
+  const l = parseFloat(document.getElementById('rCpL').value) || 0;
+  const d = parseFloat(document.getElementById('rCpD').value) || 0;
+  const crash = p + l;
+  const ratio = d > 0 ? (crash / d) : 0;
+  const txt = 'Убыток от 1 аварии: ' + Math.round(crash).toLocaleString('ru-RU') + ' руб.\n✅ Защита дешевле одной аварии в ' + ratio.toFixed(1) + ' раз.';
+  document.getElementById('resRoi8').innerText = txt;
+  if (window.teoTexts) window.teoTexts.comp = 'ТЭО: ЗАЩИТА ОТ ПЕРЕКОСА ФАЗ\n' + txt;
+};
