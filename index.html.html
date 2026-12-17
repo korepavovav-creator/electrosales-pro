@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>ЭлектроСейлз Pro — B2B-портал отдела продаж</title>
+<style>
+body{font-family:Segoe UI,Arial,sans-serif;background:#f8fafc;color:#0f172a;margin:0;padding:20px}
+.wrap{max-width:1150px;margin:0 auto}
+.top{background:linear-gradient(135deg,#0f172a,#1e3a8a);color:#fff;padding:16px 20px;border-radius:10px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.nav-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab-btn{background:rgba(255,255,255,0.14);color:#fff;border:none;padding:8px 16px;border-radius:6px;cursor:pointer;font-weight:bold;font-size:13.5px}
+.tab-btn.act{background:#059669}
+.search-bar{background:#fff;padding:14px 18px;border-radius:10px;border:1px solid #cbd5e1;margin-bottom:16px;display:flex;gap:10px;align-items:center}
+.search-bar input{flex:1;padding:10px 14px;border:1px solid #94a3b8;border-radius:6px;font-size:15px}
+.panel{background:#fff;padding:18px;border-radius:10px;border:1px solid #cbd5e1;margin-bottom:18px;box-shadow:0 1px 3px rgba(0,0,0,0.04)}
+.lbl{font-size:12px;font-weight:bold;color:#64748b;text-transform:uppercase;margin-bottom:8px;letter-spacing:0.5px}
+.s-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin-bottom:14px}
+.s-card{border:2px solid #e2e8f0;border-radius:8px;padding:10px;cursor:pointer;display:flex;align-items:center;gap:10px;background:#fff;transition:0.15s}
+.s-card:hover{border-color:#93c5fd}
+.s-card.act{border-color:#2563eb;background:#eff6ff}
+.sub-row,.period-row{display:flex;gap:8px;flex-wrap:wrap;padding-top:10px;border-top:1px solid #e2e8f0;margin-bottom:12px}
+.sub-btn{background:#f1f5f9;border:1px solid #cbd5e1;padding:6px 14px;border-radius:16px;cursor:pointer;font-weight:bold;font-size:13px}
+.sub-btn.act{background:#059669;color:#fff;border-color:#059669}
+.p-btn{background:#fff;border:1px solid #94a3b8;padding:6px 14px;border-radius:6px;cursor:pointer;font-weight:bold;font-size:13px;color:#334155}
+.p-btn.act{background:#1e40af;color:#fff;border-color:#1e40af}
+.sec-h{display:flex;justify-content:space-between;align-items:center;margin:20px 0 12px;flex-wrap:wrap;gap:10px}
+.badge{background:#dcfce7;color:#166534;padding:4px 12px;border-radius:6px;font-size:13px;font-weight:bold}
+.btn-all-w{background:#0f172a;color:#fff;border:none;padding:8px 14px;border-radius:6px;cursor:pointer;font-weight:bold;font-size:13px}
+.card{background:#fff;border:1px solid #cbd5e1;border-left:5px solid #2563eb;border-radius:8px;padding:18px;margin-bottom:14px}
+.c-top{display:flex;justify-content:space-between;margin-bottom:6px;font-weight:bold;flex-wrap:wrap;gap:6px;align-items:center}
+.c-dt{background:#dbeafe;color:#1e40af;padding:2px 8px;border-radius:4px;font-size:12px}
+.off-link{background:#eff6ff;color:#1d4ed8;text-decoration:none;padding:2px 9px;border-radius:4px;font-size:12px;border:1px solid #bfdbfe}
+.c-p{background:#f1f5f9;padding:10px 12px;border-radius:6px;font-size:14px;margin:8px 0 12px}
+.btn-sell{background:#059669;color:#fff;border:none;padding:9px 16px;border-radius:6px;cursor:pointer;font-weight:bold;font-size:13.5px}
+.btn-w{background:#fff;color:#0f172a;border:1px solid #94a3b8;padding:8px 12px;border-radius:6px;cursor:pointer;font-weight:bold;font-size:13px;margin-left:6px}
+.pitch-box{display:none;margin-top:14px;padding-top:14px;border-top:1px dashed #cbd5e1}
+.p-block{padding:10px 12px;border-radius:6px;margin-bottom:8px;font-size:13.5px}
+.p-pain{background:#fef2f2;border-left:3px solid #dc2626}
+.p-prod{background:#f0fdf4;border-left:3px solid #16a34a}
+.p-talk{background:#eff6ff;border-left:3px solid #2563eb;font-style:italic}
+.q-box{margin-top:12px;background:#f8fafc;padding:12px;border-radius:6px;border:1px solid #cbd5e1}
+.q-row{display:flex;gap:8px;margin-top:6px}
+.q-row input{flex:1;padding:8px;border:1px solid #94a3b8;border-radius:5px;font-size:13px}
+.btn-ask{background:#1e40af;color:#fff;border:none;padding:8px 14px;border-radius:5px;cursor:pointer;font-weight:bold;font-size:13px}
+.q-ans{margin-top:8px;padding:8px 10px;background:#fff;border-left:3px solid #059669;font-size:13px}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.calc-card{background:#fff;border:1px solid #cbd5e1;border-radius:10px;padding:18px}
+.calc-card h3{margin-top:0;color:#1e40af;font-size:16px}
+.calc-card label{display:block;font-size:12px;font-weight:bold;color:#475569;margin:8px 0 4px}
+.calc-card input,.calc-card select{width:100%;padding:8px;border:1px solid #94a3b8;border-radius:6px;box-sizing:border-box}
+.calc-res{margin-top:12px;padding:10px;background:#eff6ff;border-left:3px solid #1e40af;font-size:13.5px;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+<div><strong style="font-size:21px">💼 ЭлектроСейлз Pro</strong> <span style="color:#93c5fd;font-size:13px">| Инструмент B2B-продаж и переговоров</span></div>
+<div class="nav-tabs">
+<button class="tab-btn act" id="tSales" onclick="switchTab('sales')">🎯 Поводы и скрипты КП</button>
+<button class="tab-btn" id="tCalc" onclick="switchTab('calc')">🧮 Быстрые расчеты для клиента</button>
+</div>
+</div>
+
+<div id="viewSales">
+<div class="search-bar">
+<span style="font-size:18px">🔍</span>
+<input type="text" id="globalSearch" placeholder="Поиск по базе продаж (введите: ИБП, УЗДП, лифт, штраф, частотник, теплицы, кабель)..." onkeyup="draw()">
+<button class="btn-w" onclick="document.getElementById('globalSearch').value='';draw()">Сбросить</button>
+</div>
+
+<div id="selectorsWrap" class="panel">
+<div class="lbl">Шаг 1. Выберите отрасль клиента (12 направлений):</div>
+<div class="s-grid" id="sGrid"></div>
+
+<div class="lbl">Шаг 2. Выберите тип объекта клиента:</div>
+<div class="sub-row" id="subRow"></div>
+
+<div class="lbl">Шаг 3. Выберите период изменений (глубина проработки):</div>
+<div class="period-row" style="margin-bottom:0">
+<button class="p-btn" onclick="setDays(7,this)">За 7 дней</button>
+<button class="p-btn" onclick="setDays(30,this)">За 1 месяц</button>
+<button class="p-btn" onclick="setDays(90,this)">За 3 месяца</button>
+<button class="p-btn" onclick="setDays(180,this)">За полгода</button>
+<button class="p-btn" onclick="setDays(365,this)">За 1 год</button>
+<button class="p-btn act" onclick="setDays(1095,this)">За 3 года</button>
+</div>
+</div>
+
+<div class="sec-h">
+<div>
+<strong style="font-size:18px" id="secTitle">🎯 Поводы для встречи и звонка</strong>
+<span class="badge" id="objBadge" style="margin-left:8px"></span>
+</div>
+<button class="btn-all-w" onclick="exportAll()">📥 Скачать план встречи (.doc)</button>
+</div>
+<div id="cardsBox"></div>
+</div>
+
+<div id="viewCalc" style="display:none">
+<div class="calc-grid" id="calcContainer"></div>
+</div>
+</div>
+<script src="sales_part1.js"></script>
+<script src="sales_part2.js"></script>
+<script src="sales_part3.js"></script>
+<script src="sales_part4.js"></script>
+<script src="auto_updates.js"></script>
+<script src="calc.js"></script>
+<script src="calc_ext.js"></script>
+<script src="calc_pro.js"></script>
+<script src="sales_ai.js"></script>
+<script>
+let cSec='agro',cSub='gh',cDays=1095;
+const TODAY=new Date(2026,11,17);
+
+function mk(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e;}
+
+function switchTab(tab){
+document.getElementById('viewSales').style.display=tab==='sales'?'block':'none';
+document.getElementById('viewCalc').style.display=tab==='calc'?'block':'none';
+document.getElementById('tSales').classList.toggle('act',tab==='sales');
+document.getElementById('tCalc').classList.toggle('act',tab==='calc');
+if(tab==='calc'&&typeof renderCalcs==='function')renderCalcs();
+}
+
+function parseRuDate(str){
+const p=str.split('.');
+if(p.length!==3)return TODAY;
+return new Date(parseInt(p[2],10),parseInt(p[1],10)-1,parseInt(p[0],10));
+}
+
+function makeDocUrl(code){
+const clean=code.split('(')[0].trim();
+const q=encodeURIComponent(clean+' текст действующая редакция');
+return 'https://'+'ya.ru/search/'+String.fromCharCode(63)+'text='+q;
+}
+
+function setDays(days,btn){
+cDays=days;
+document.querySelectorAll('.p-btn').forEach(b=>b.classList.remove('act'));
+btn.classList.add('act');
+draw();
+}
+
+function draw(){
+if(typeof salesDB==='undefined')return;
+const query=document.getElementById('globalSearch').value.trim().toLowerCase();
+const selWrap=document.getElementById('selectorsWrap');
+let items=[],badgeTxt='';
+
+if(query.length>=2){
+selWrap.style.display='none';
+document.getElementById('secTitle').textContent='🔍 Результаты поиска по базе продаж: «'+query+'»';
+Object.keys(salesDB).forEach(sk=>{
+Object.keys(salesDB[sk].subs).forEach(sbk=>{
+const sub=salesDB[sk].subs[sbk];
+sub.items.forEach(it=>{
+const hay=(it.c+' '+it.h+' '+it.p+' '+it.pain+' '+it.prod+' '+it.talk).toLowerCase();
+if(hay.includes(query))items.push(Object.assign({},it,{objName:salesDB[sk].n+' → '+sub.t,role:sub.role}));
+});
+});
+});
+badgeTxt='Найдено поводов: '+items.length;
+} else {
+selWrap.style.display='block';
+document.getElementById('secTitle').textContent='🎯 Поводы для встречи и звонка';
+const sg=document.getElementById('sGrid');sg.innerHTML='';
+Object.keys(salesDB).forEach(k=>{
+const c=mk('div','s-card'+(k===cSec?' act':''));
+c.onclick=()=>{cSec=k;cSub=Object.keys(salesDB[k].subs)[0];draw();};
+const ic=mk('span','',salesDB[k].i);ic.style.fontSize='22px';
+const inf=mk('div');inf.append(mk('strong','',salesDB[k].n),mk('br'),mk('small','',salesDB[k].d));
+c.append(ic,inf);sg.appendChild(c);
+});
+const subs=salesDB[cSec].subs,sr=document.getElementById('subRow');sr.innerHTML='';
+Object.keys(subs).forEach(k=>{
+const b=mk('button','sub-btn'+(k===cSub?' act':''),subs[k].t);
+b.onclick=()=>{cSub=k;draw();};sr.appendChild(b);
+});
+const cur=subs[cSub];
+items=cur.items.filter(x=>{
+const d=parseRuDate(x.dt);
+return ((TODAY-d)/(1000*60*60*24))<=cDays;
+}).map(it=>Object.assign({},it,{role:cur.role}));
+badgeTxt=cur.t+' ('+cur.role+') • Поводов: '+items.length;
+}
+
+document.getElementById('objBadge').textContent=badgeTxt;
+const box=document.getElementById('cardsBox');box.innerHTML='';
+
+if(items.length===0){
+box.appendChild(mk('div','card','За выбранный период или по вашему запросу поводов не найдено.'));
+return;
+}
+
+items.forEach(x=>{
+const c=mk('div','card'),tp=mk('div','c-top');
+const leftTop=mk('div');
+const cd=mk('strong','',x.c);cd.style.color='#1e40af';
+leftTop.append(cd);
+if(x.objName){
+const ob=mk('span','',' ['+x.objName+']');ob.style.color='#059669';ob.style.fontSize='12.5px';
+leftTop.append(ob);
+}
+const lnk=mk('a','off-link','🔗 Текст документа ↗');
+lnk.href=makeDocUrl(x.c);lnk.target='_blank';lnk.style.marginLeft='8px';
+leftTop.append(lnk);
+
+tp.append(leftTop,mk('span','c-dt','📅 '+x.dt));
+const h=mk('div','',x.h);h.style.fontWeight='bold';h.style.fontSize='16px';
+const p=mk('div','c-p','Что изменилось: '+x.p);
+
+const pb=mk('div','pitch-box');
+pb.append(
+mk('div','p-block p-pain','⚠️ Боль / Риск клиента: '+x.pain),
+mk('div','p-block p-prod','📦 Решение / Что продаем: '+x.prod),
+mk('div','p-block p-talk','💬 Фраза для начала разговора: «'+x.talk+'»')
+);
+
+const qb=mk('div','q-box');
+qb.append(mk('strong','','💬 Спросить ИИ-тренера: как аргументировать или отработать возражение?'));
+const qr=mk('div','q-row');
+const qInp=mk('input');qInp.placeholder='Например: клиент говорит, что уже закупил обычные УЗО — как переубедить?';
+const qBtn=mk('button','btn-ask','Спросить');
+const qHist=mk('div');
+qBtn.onclick=()=>{
+if(!qInp.value.trim())return;
+const ansText=window.getSalesAdvice?window.getSalesAdvice(qInp.value.trim(),x.c,x.h,x.role||'Заказчик'):'Ошибка подключения sales_ai.js';
+qHist.appendChild(mk('div','q-ans',ansText));qInp.value='';
+};
+qr.append(qInp,qBtn);qb.append(qr,qHist);pb.appendChild(qb);
+
+const b1=mk('button','btn-sell','💼 Аргументы, КП и помощь в диалоге');
+b1.onclick=()=>{pb.style.display=pb.style.display==='block'?'none':'block';};
+const b2=mk('button','btn-w','📥 Шпаргалка в Word');
+b2.onclick=()=>{
+const t='ПЛАН ПЕРЕГОВОРОВ ('+(x.role||'Клиент')+')\nПОВОД: '+x.c+' ('+x.dt+') — '+x.h+'\nСУТЬ: '+x.p+'\n\nРИСК КЛИЕНТА: '+x.pain+'\nЧТО ПРЕДЛАГАЕМ: '+x.prod+'\nЗАХОД В РАЗГОВОР: «'+x.talk+'»';
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',t],{type:'application/msword'}));a.download='KP_Vstrecha.doc';a.click();
+};
+
+c.append(tp,h,p,b1,b2,pb);box.appendChild(c);
+});
+}
+
+function exportAll(){
+const cur=salesDB[cSec].subs[cSub];
+const items=cur.items.filter(x=>((TODAY-parseRuDate(x.dt))/(1000*60*60*24))<=cDays);
+if(items.length===0){alert('Нет поводов для выгрузки.');return;}
+let text='СВОДНЫЙ ПЛАН ПЕРЕГОВОРОВ: '+cur.t+' ('+cur.role+')\n==================================================\n\n';
+items.forEach((x,i)=>{
+text+=(i+1)+'. '+x.c+' ('+x.dt+') — '+x.h+'\nЧто изменилось: '+x.p+'\nБоль клиента: '+x.pain+'\nЧто продаем: '+x.prod+'\nФраза для звонка: «'+x.talk+'»\n\n--------------------------------------------------\n\n';
+});
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',text],{type:'application/msword'}));a.download='Plan_Prodazh_'+cSub+'.doc';a.click();
+}
+draw();
+</script>
+</body>
+</html>
