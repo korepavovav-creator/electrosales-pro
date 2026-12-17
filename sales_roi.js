@@ -128,22 +128,48 @@ window.cR3 = function() {
   const mat = document.getElementById('rBusMat').value;
   const len = +document.getElementById('rBusL').value || 100;
   const taps = +document.getElementById('rBusTap').value || 0;
-  const kg = i <= 400 ? 1.0 : (i <= 800 ? 0.85 : 0.75);
-  const ampOne = (mat === 'cu' ? 430 : 335) * kg;
-  const nCab = Math.max(1, Math.ceil(i / ampOne));
-  const pCabM = mat === 'cu' ? 13500 : 4800;
-  const cabTotal = len * (nCab * pCabM + nCab * 3200 + Math.ceil(nCab / 2) * 2400) + nCab * 4500 + taps * 38000;
-  const bAl = { 400: 14500, 800: 19500, 1600: 29500, 2500: 43000, 3200: 56000 };
-  const pBusM = (bAl[i] || 29500) * (mat === 'cu' ? 1.55 : 1.0);
-  const busTotal = len * (pBusM + 2600) + taps * 25000;
+
+  let nCab = 1, cabDesc = '', pCabM = 0;
+  if (i <= 400) {
+    cabDesc = mat === 'cu' ? '1 × (4×185 мм²)' : '1 × (4×240 мм²)';
+    pCabM = mat === 'cu' ? 9800 : 3900;
+  } else {
+    const kg = i <= 800 ? 0.85 : 0.75;
+    nCab = Math.max(2, Math.ceil(i / ((mat === 'cu' ? 430 : 340) * kg)));
+    cabDesc = nCab + ' × (4×240 мм²), ПУЭ Кп=' + kg;
+    pCabM = mat === 'cu' ? 13500 : 4800;
+  }
+
+  // Реальная смета материалов + СМР
+  const cabMat = len * (nCab * pCabM + Math.ceil(nCab / 2) * 2400) + taps * (i <= 400 ? 18000 : 42000);
+  const cabWork = len * nCab * 3200 + nCab * 5000;
+  const cabTotal = cabMat + cabWork;
+
+  const bAl = { 400: 15500, 800: 21000, 1600: 32000, 2500: 46000, 3200: 61000 };
+  const busMat = len * ((bAl[i] || 32000) * (mat === 'cu' ? 1.55 : 1.0)) + taps * (i <= 400 ? 17000 : 28000);
+  const busWork = len * 2200;
+  const busTotal = busMat + busWork;
+
+  const daysSaved = Math.max(2, Math.round((len * nCab) / 25));
   const diff = cabTotal - busTotal;
-  const t = 'На ' + i + ' А (ПУЭ Кп=' + kg + '): ' + nCab + ' ниток (4×240 мм²)\n' +
-    'Смета кабеля с СМР: ~' + Math.round(cabTotal).toLocaleString('ru-RU') + ' руб.\n' +
-    'Смета ШП: ~' + Math.round(busTotal).toLocaleString('ru-RU') + ' руб.\n' +
-    (diff >= 0 ? '✅ Экономия с ШП: ' + Math.round(diff).toLocaleString('ru-RU') + ' руб.' : '⚠️ Кабель дешевле на ' + Math.abs(Math.round(diff)).toLocaleString('ru-RU') + ' руб.');
+
+  let verdict = '';
+  if (i <= 400 && taps < 6) {
+    verdict = '⚠️ На 400 А кабель дешевле на ' + Math.abs(Math.round(diff)).toLocaleString('ru-RU') + ' руб. ШП оправдан только при частой перестановке станков.';
+  } else if (diff >= 0) {
+    verdict = '✅ За счёт экономии на лотках и СМР (' + Math.round(cabWork - busWork).toLocaleString('ru-RU') + ' руб.) ШП выгоднее под ключ на ' + Math.round(diff).toLocaleString('ru-RU') + ' руб.';
+  } else {
+    verdict = 'ℹ️ ШП дороже на ' + Math.abs(Math.round(diff)).toLocaleString('ru-RU') + ' руб., но экономит ~' + daysSaved + ' дн. монтажа, 70% места в шахте и затраты при переносе нагрузки.';
+  }
+
+  const t = 'На ' + i + ' А (' + (mat === 'cu' ? 'Медь' : 'Алюминий') + '): ' + cabDesc + '\n' +
+    'Кабель под ключ: ~' + Math.round(cabTotal).toLocaleString('ru-RU') + ' руб. (в т.ч. СМР ' + Math.round(cabWork).toLocaleString('ru-RU') + ' руб.)\n' +
+    'Шинопровод под ключ: ~' + Math.round(busTotal).toLocaleString('ru-RU') + ' руб. (в т.ч. СМР ' + Math.round(busWork).toLocaleString('ru-RU') + ' руб.)\n' + verdict;
+
   document.getElementById('resR3').innerText = t;
-  window.teoTexts.bus = 'ШИНОПРОВОД VS КАБЕЛЬ:\n' + t;
+  window.teoTexts.bus = 'СРАВНЕНИЕ ШИНОПРОВОДА И КАБЕЛЯ:\n' + t;
 };
+
 
 window.cR4 = function() {
   const p = +document.getElementById('rVfdP').value || 0;
