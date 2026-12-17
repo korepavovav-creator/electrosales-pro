@@ -71,10 +71,11 @@ window.calcRoi6 = function() {
   const tar = +document.getElementById('rTpTar').value || 0;
   const diff = +document.getElementById('rTpDiff').value || 0;
 
-  let p0Old = 1.80, p0New = 0.75, pkOld = 7.6, pkNew = 5.4;
-  if (nom === '400')  { p0Old = 1.25; p0New = 0.52; pkOld = 5.5;  pkNew = 3.9; }
-  if (nom === '1000') { p0Old = 2.45; p0New = 1.05; pkOld = 10.8; pkNew = 7.8; }
-  if (nom === '1600') { p0Old = 3.40; p0New = 1.45; pkOld = 16.5; pkNew = 11.8; }
+  let p0Old = 1.80, p0New = 0.78, pkOld = 7.6, pkNew = 6.7;
+  if (nom === '400')  { p0Old = 1.25; p0New = 0.55; pkOld = 5.5;  pkNew = 4.8; }
+  if (nom === '1000') { p0Old = 2.45; p0New = 1.10; pkOld = 10.8; pkNew = 9.6; }
+  if (nom === '1600') { p0Old = 3.40; p0New = 1.50; pkOld = 16.5; pkNew = 14.5; }
+
 
   const deltaP = (p0Old - p0New) + (pkOld - pkNew) * kz * kz * 1.15;
   const saveKw = deltaP * 8760, saveRub = saveKw * tar;
