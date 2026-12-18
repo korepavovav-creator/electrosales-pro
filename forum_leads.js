@@ -11,7 +11,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Вопросы гос. инспектору Ростехнадзора - 2",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=24855",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=24855",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -19,7 +19,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 86",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=24855&start=1700",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=24855&start=1700",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -27,7 +27,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Посл. сообщение:",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=24855",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=24855",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -35,7 +35,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Вопрос гос. инспектору Ростехнадзора",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=11711",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=11711",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -43,7 +43,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 70",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=11711&start=1380",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=11711&start=1380",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -51,7 +51,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Темы из &quot;недр&quot; данного раздела",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=9602",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=9602",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -59,7 +59,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Двигатель вентилятора Systemair",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81270",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81270",
     "action": "Проблема с качеством сети или приводом. Предложите бесплатный замер гармоник или подбор ЧРП/УКРМФ с дросселями.",
     "dt": "18.12.2026"
   },
@@ -67,7 +67,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Необходимость полной замены электропроводки каждые 15 лет",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81245",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81245",
     "action": "Клиент ищет замену оборудованию. Срочно предложите таблицу прямых аналогов в наличии со склада с сохранением габаритов.",
     "dt": "18.12.2026"
   },
@@ -75,7 +75,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Влияние на стабилизатор солнечного инвертора,",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81151",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81151",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -83,7 +83,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Проходные выключатели",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81047",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81047",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -91,7 +91,7 @@ window.FORUM_LEADS = [
     "role": "ss",
     "title": "диспетчеризация",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81064",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81064",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -99,7 +99,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "ПУЭ 6 или 7 издание на Английском",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=38385",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=38385",
     "action": "У автора горит согласование или проверка норм. Предложите бесплатную консультацию инженера и подбор решения под нормы.",
     "dt": "18.12.2026"
   },
@@ -107,7 +107,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Сечение проводов на границе ответственности",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81058",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81058",
     "action": "Вопрос по кабельным трассам. Предложите проверку сечения/потерь, расчёт шинопровода или альбом сертификатов ОКЛ.",
     "dt": "18.12.2026"
   },
@@ -115,7 +115,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Расстояния между кабелями 6-10 кВ и 0.4 кВ",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81048",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81048",
     "action": "Вопрос по кабельным трассам. Предложите проверку сечения/потерь, расчёт шинопровода или альбом сертификатов ОКЛ.",
     "dt": "18.12.2026"
   },
@@ -123,7 +123,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "АВР, время задержек срабатывания, выбор реле напряжения",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=81020",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=81020",
     "action": "Клиент подбирает резервное питание (ДГУ/АВР/ИБП). Сделайте расчёт пусковых токов и предложите поставку станции под ключ с АВР.",
     "dt": "18.12.2026"
   },
@@ -131,7 +131,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Сгорел трансформатор",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=80953",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=80953",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -139,7 +139,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Подключение приточного вентилятора с нагревателем",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=80975",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=80975",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -147,7 +147,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Самовольная смена вращения однофазного двигателя",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=80979",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=80979",
     "action": "Проблема с качеством сети или приводом. Предложите бесплатный замер гармоник или подбор ЧРП/УКРМФ с дросселями.",
     "dt": "18.12.2026"
   },
@@ -155,7 +155,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Вопрос профессионального чайника",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=63457",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=63457",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -163,7 +163,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Как правильно выполнить ДСУП во взрывоопасном помещении В-1а?",
     "desc": "Раздел: Электрик Инфо (Общий форум)",
-    "url": "http://www.electrik.org/forum/index.php?s=22534a8ef24819e63581636c8a62bd8f&showtopic=80934",
+    "url": "http://www.electrik.org/forum/index.php?s=8d71b05b7cc3d24137ff7c1b6525fc29&showtopic=80934",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -171,7 +171,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем сварочный инвертор Barmaley&#39;я. Часть 9",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=47787",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=47787",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -179,7 +179,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 311",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=47787&start=6200",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=47787&start=6200",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -187,7 +187,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "каВо-чАво",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=23971",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=23971",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -195,7 +195,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 184",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=23971&start=3660",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=23971&start=3660",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -203,7 +203,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем резонансный сварочный инвертор Vadne1&#39;я. Часть 3-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=13120",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=13120",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -211,7 +211,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 677",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=13120&start=13520",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=13120&start=13520",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -219,7 +219,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Домашние технологии изготовления печатных плат",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=8497",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=8497",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -227,7 +227,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 63",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=8497&start=1240",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=8497&start=1240",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -235,7 +235,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем сварочный инвертор Barmaley&#39;я. Часть 8-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=12944",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=12944",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -243,7 +243,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 1149",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=12944&start=22960",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=12944&start=22960",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -251,7 +251,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем резонансный сварочный инвертор Vadne1&#39;я. Часть 2-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=10077",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=10077",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -259,7 +259,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 100",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=10077&start=1980",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=10077&start=1980",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -267,7 +267,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем сварочный инвертор Barmaley&#39;я. Часть 7-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=11769",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=11769",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -275,7 +275,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем сварочный инвертор Barmaley,я. Часть 6-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=10708",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=10708",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -283,7 +283,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 98",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=10708&start=1940",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=10708&start=1940",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -291,7 +291,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем сварочный инвертор Barmaley,я. Часть 5-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=9599",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=9599",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -299,7 +299,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 93",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=9599&start=1840",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=9599&start=1840",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -307,7 +307,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем резонансный сварочный инвертор Vadne1&#39;я. Часть 1-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=6243",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=6243",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -315,7 +315,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Делаем сварочный инвертор Barmaley&#39;я. Часть 4-я.",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=8942",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=8942",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -323,7 +323,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 99",
     "desc": "Раздел: Электрик Инфо (Пром. электрика)",
-    "url": "http://www.electrik.org/forum/index.php?s=2ca0a3751014180352eacb21b8561ea0&showtopic=8942&start=1960",
+    "url": "http://www.electrik.org/forum/index.php?s=0fe1eccc68e4e625d4d2bc2448063987&showtopic=8942&start=1960",
     "action": "Живая ветка профильного форума РФ. Перейдите в тему, дайте грамотный ответ по существу и предложите в личку прислать схему для бесплатного расчёта.",
     "dt": "18.12.2026"
   },
@@ -331,7 +331,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Оформление наряда-допуска",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=6468",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=6468",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -339,7 +339,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "&raquo; 7",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=6468&start=120",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=6468&start=120",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -347,7 +347,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Инструкция по переключениям в ЭУ потребителя",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=79425",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=79425",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -355,7 +355,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Коммерческий учет",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=79354",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=79354",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -363,7 +363,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "ЭУ передана на обслуживание.Оформление ОЖ.",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=78755",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=78755",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -371,7 +371,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Техническое освидетельствование электроустановок",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=78256",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=78256",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -379,7 +379,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Совмещение производитель/допускающий",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=78175",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=78175",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -387,7 +387,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Оперативник выдающий наряд - правило или исключение",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=20241",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=20241",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -395,7 +395,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Уведомление о готовности на ввод",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=77434",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=77434",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -403,7 +403,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Кто должен выдавать наряд?",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=77306",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=77306",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -411,7 +411,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Один наряд-допуск или несколько",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=77169",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=77169",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -419,7 +419,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "ПТЭЭП. Глава 1.8. Техническая документация",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=77086",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=77086",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -427,7 +427,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Оборудование до и выше 1000 В в одном помещении",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=76742",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=76742",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -435,7 +435,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Правила проведения противоаварийных тренировок в организациях электроэнергетики Российской Федерации, утв. приказом Минэнерго России от 26 января 2021",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=76728",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=76728",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -443,7 +443,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Документация ответственного за ЭХ",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=75137",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=75137",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -451,7 +451,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Положение о проверке электрохозяйства",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=75218",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=75218",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -459,7 +459,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "ППР при общестроительных работах в действующей ЭУ",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=74541",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=74541",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -467,7 +467,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Наряд-допуск, совмещение обязанностей выдающего наряд и ответственного руководителя.",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=17403",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=17403",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -475,7 +475,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Вопрос по ведению оперативного журнала",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=72313",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=72313",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   },
@@ -483,7 +483,7 @@ window.FORUM_LEADS = [
     "role": "eng",
     "title": "Журнал выдачи и возврата ключей от электроустановок",
     "desc": "Раздел: Электрик Инфо (Автоматика / Щиты)",
-    "url": "http://www.electrik.org/forum/index.php?s=f1ca9a7af24822daea7abbaeaa41eb60&showtopic=72059",
+    "url": "http://www.electrik.org/forum/index.php?s=31742522941ff22dc7a92f2a0bbcacb9&showtopic=72059",
     "action": "Потребность в щитовом оборудовании. Попросите однолинейную схему или ТЗ в личку — сделаем расчёт и КП за 1 день.",
     "dt": "18.12.2026"
   }
