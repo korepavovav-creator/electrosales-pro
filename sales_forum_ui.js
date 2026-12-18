@@ -33,7 +33,7 @@ window.renderForumLeads = function(roleFilter) {
   const leads = Array.isArray(window.FORUM_LEADS) ? window.FORUM_LEADS : [];
 
   box.innerHTML = '<div class="panel">' +
-    '<strong style="font-size:17px;color:#0f172a;">🕵️ Мониторинг профильных форумов (DWG.ru, АВОК, Проектант, Электрик Инфо, Proekt.by)</strong>' +
+    '<strong style="font-size:17px;color:#0f172a;">🕵️ Мониторинг профильных форумов РФ (DWG.ru, АВОК, Электрик Инфо)</strong>' +
     '<div style="font-size:13px;color:#475569;margin:4px 0 12px;">Свежие вопросы специалистов. Выберите роль, прочитайте инструкцию и оставьте экспертный ответ на форуме.</div>' +
     '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
     '<button class="sub-btn' + (roleFilter==='all'?' act':'') + '" onclick="renderForumLeads(\'all\')">Все роли (' + leads.length + ')</button>' +
